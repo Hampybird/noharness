@@ -1,0 +1,7 @@
+node_modules/
+dist/
+*.tgz
+__pycache__/
+
+# 运行时诊断产物（不进分发）
+tmp-*.log

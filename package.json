@@ -1,0 +1,40 @@
+{
+  "name": "noharness",
+  "version": "0.1.0",
+  "description": "A harness-less personal agent — 循环是主轴，递归与自迭代是入口，别 harness",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Hampybird/noharness"
+  },
+  "homepage": "https://github.com/Hampybird/noharness#readme",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "noharness": "./dist/cli.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli.ts",
+    "smoke": "tsx scripts/smoke.mts",
+    "typecheck": "tsc --noEmit",
+    "build": "node build.mjs",
+    "watch": "node build.mjs --watch",
+    "link": "npm run build && npm link",
+    "start": "node dist/cli.js"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.0.0",
+    "esbuild": "^0.25.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "dependencies": {
+    "ink": "file:vendor/ink",
+    "react": "^19.2.4",
+    "string-width": "^9.0.0"
+  }
+}
